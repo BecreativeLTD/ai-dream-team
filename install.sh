@@ -93,6 +93,11 @@ mkdir -p "$CLAUDE_CONFIG_DIR"
 
 # Copy CLAUDE.md — this is what activates all agents in Claude Code
 if [ -f "$INSTALL_DIR/CLAUDE.md" ]; then
+    if [ -f "$CLAUDE_CONFIG_DIR/CLAUDE.md" ]; then
+        BACKUP="$CLAUDE_CONFIG_DIR/CLAUDE.md.backup-$(date +%Y%m%d-%H%M%S)"
+        cp "$CLAUDE_CONFIG_DIR/CLAUDE.md" "$BACKUP"
+        echo -e "  ${YELLOW}!${NC} Existing CLAUDE.md backed up to $BACKUP"
+    fi
     cp "$INSTALL_DIR/CLAUDE.md" "$CLAUDE_CONFIG_DIR/CLAUDE.md"
     echo -e "  ${GREEN}✓${NC} CLAUDE.md installé (100 agents activés)"
 fi
