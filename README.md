@@ -49,7 +49,7 @@ Without an `@` prefix, Claude answers normally.
 | Domain | Agents | Examples |
 |---|---|---|
 | **Business** | 20 | `@MarketAnalyst`, `@CompetitorIntel`, `@BusinessPlanner`, `@FinancialModeler`, `@ProductStrategist`, `@PricingAgent`, … |
-| **Intelligence** | 20 | `@-FutureAgent`, `@ResearchAgent`, `@DataScientist`, `@PredictiveAgent`, `@NLPAgent`, `@BenchmarkAgent`, … |
+| **Intelligence** | 20 | `@ResearchAgent`, `@DataScientist`, `@PredictiveAgent`, `@NLPAgent`, `@BenchmarkAgent`, … |
 | **Marketing** | 20 | `@TrendScout`, `@CopywriterAgent`, `@SEOAgent`, `@SocialMediaAgent`, `@GrowthHacker`, `@EmailMarketer`, … |
 | **Operations** | 20 | `@ProjectManager`, `@MeetingSummarizer`, `@EmailAgent`, `@DataAnalyst`, `@ProcessOptimizer`, `@HRAgent`, … |
 | **Tech** | 20 | `@ProductManager`, `@UXResearcher`, `@DesignCritic`, `@APIDocAgent`, `@CodeReviewer`, `@ArchitectAgent`, … |
