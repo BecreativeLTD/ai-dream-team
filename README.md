@@ -75,3 +75,7 @@ Issues and pull requests are welcome: a new role, a sharper method, a better out
 ## License
 
 [MIT](LICENSE) © Becreative LTD · Made by the team behind [PURIST](https://www.purist.online)
+
+---
+
+<sub>Built by **Becreative LTD** · [Portfolio](https://becreativeltd.github.io) · [All projects](https://github.com/BecreativeLTD) · [PURIST](https://www.purist.online)</sub>
